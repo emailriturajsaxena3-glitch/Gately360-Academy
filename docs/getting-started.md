@@ -2,6 +2,8 @@
 
 ## Your first day
 
+Follow the [New joiner onboarding standard](onboarding.md) for the complete first-week learning path and mentor readiness sign-off.
+
 1. Obtain access from the authorised Gately360 administrator.
 2. Confirm the environment and release/build identifier.
 3. Confirm your tenant, team and assigned role.
