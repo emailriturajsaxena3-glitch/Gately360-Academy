@@ -66,3 +66,13 @@
 6. Check reports against source transactions.
 7. Test both allowed and denied permissions.
 8. Record every failure honestly.
+
+## Onboarding readiness
+- [ ] Confirm environment, build, tenant and role before testing
+- [ ] Complete the assigned Academy learning path
+- [ ] Demonstrate safe use of synthetic data
+- [ ] Verify persistence and related-record consistency
+- [ ] Submit a reproducible defect report with sanitised evidence
+- [ ] Obtain mentor approval for supervised testing
+
+See the [New joiner onboarding standard](../onboarding.md). Completing this checklist does not authorise production testing.
