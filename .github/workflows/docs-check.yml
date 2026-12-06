@@ -1,4 +1,5 @@
 name: Documentation quality
+# Rebuild the published Vercel static snapshot whenever Academy content changes.
 
 on:
   push:
