@@ -42,6 +42,7 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Getting started: getting-started.md
+  - New joiner onboarding: onboarding.md
   - Product guides:
       - CRM:
           - Contacts: crm/contacts.md
