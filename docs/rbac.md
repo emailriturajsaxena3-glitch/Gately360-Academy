@@ -1,5 +1,7 @@
 # Teams, roles and RBAC
 
+For the complete customer setup sequence—from first Owner creation to Admin, Manager and Agent invitations, team/project assignment, access verification and leaver handling—use the [Organisation Owner-to-Team onboarding playbook](organisation-onboarding.md). This page focuses on permission concepts and testing.
+
 ## What is RBAC?
 
 Role-Based Access Control determines which users can access modules and perform actions. Test actual permissions; do not infer access from a role's name.
