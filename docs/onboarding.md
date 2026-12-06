@@ -1,6 +1,6 @@
 # Gately360 onboarding standard
 
-This page defines the repeatable onboarding path for new joiners and the mentor/QA sign-off expected before independent testing.
+This page defines the repeatable onboarding path for new joiners and the mentor/QA sign-off expected before independent testing. It starts after organisation-level provisioning; Owners and implementation teams should first follow the [Organisation Owner-to-Team onboarding playbook](organisation-onboarding.md).
 
 ## Audience and ownership
 
