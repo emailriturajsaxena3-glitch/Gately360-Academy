@@ -1,5 +1,7 @@
 # Administration and settings
 
+For end-to-end organisation creation, first-Owner setup, staff invitations, team assignment, access reviews and go-live, follow the [Organisation Owner-to-Team onboarding playbook](organisation-onboarding.md).
+
 ## Settings
 
 1. Open Administration/Settings if permitted.
