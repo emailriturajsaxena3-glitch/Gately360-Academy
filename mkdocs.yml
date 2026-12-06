@@ -43,6 +43,7 @@ nav:
   - Home: index.md
   - Getting started: getting-started.md
   - New joiner onboarding: onboarding.md
+  - Organisation Owner-to-Team setup: organisation-onboarding.md
   - Product guides:
       - CRM:
           - Contacts: crm/contacts.md
