@@ -1,0 +1,73 @@
+site_name: Gately360 Academy
+site_description: Learn Gately360, understand its modules and test business workflows with confidence.
+repo_url: https://github.com/emailriturajsaxena3-glitch/Gately360-Academy
+repo_name: Gately360-Academy
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  logo: assets/gately360-mark.svg
+  favicon: assets/gately360-mark.svg
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Product guides:
+      - CRM:
+          - Contacts: crm/contacts.md
+          - Leads: crm/leads.md
+          - Activities and follow-ups: crm/activities.md
+          - Pipeline: crm/pipeline.md
+      - Sales: sales.md
+      - Projects and inventory: inventory.md
+      - Booking and cancellation: bookings.md
+      - Documents and KYC: documents.md
+      - Communications and automation: communications.md
+      - Customer handover: customer-handover.md
+      - Channel partners: channel-partners.md
+      - Procurement and vendors: procurement.md
+      - Stores and materials: stores.md
+      - Construction and project controls: construction.md
+      - Accounting: accounting.md
+      - Teams and RBAC: rbac.md
+      - Analytics and reports: analytics.md
+      - Import and export: import-export.md
+      - Administration: administration.md
+  - Manual QA:
+      - Testing handbook: manual-testing/index.md
+      - Test case library: manual-testing/test-cases.md
+      - End-to-end scenarios: manual-testing/e2e-scenarios.md
+      - Bug reporting: manual-testing/bug-reporting.md
+      - Fresher checklist: manual-testing/fresher-checklist.md
+  - Troubleshooting: troubleshooting.md
+  - Glossary: glossary.md
