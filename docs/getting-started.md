@@ -1,5 +1,9 @@
 # Getting started
 
+## Are you setting up a customer organisation?
+
+If you are the customer Owner or implementation lead, begin with the [Organisation Owner-to-Team onboarding playbook](organisation-onboarding.md). It covers workspace creation, Admin/Manager/Agent provisioning, access assignment, business configuration, acceptance and go-live. The new-joiner path below is for an employee who has already been given access.
+
 ## Your first day
 
 Follow the [New joiner onboarding standard](onboarding.md) for the complete first-week learning path and mentor readiness sign-off.
