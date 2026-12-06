@@ -4,6 +4,7 @@ Gately360 Academy is the learning and quality-assurance hub for people who are n
 
 ## Learning paths
 
+- **Organisation Owners and implementation teams:** follow the [Organisation Owner-to-Team onboarding playbook](organisation-onboarding.md) from first workspace creation through staff access and go-live.
 - **New joiners:** start with [Getting started](getting-started.md), then follow the [Fresher checklist](manual-testing/fresher-checklist.md).
 - **Business users:** explore the product guides for CRM, sales, projects, bookings, documents, operations and accounting.
 - **Manual testers:** read the [Testing handbook](manual-testing/index.md), practise the [test case library](manual-testing/test-cases.md), and run the [end-to-end scenarios](manual-testing/e2e-scenarios.md).
