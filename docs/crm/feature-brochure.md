@@ -1,163 +1,96 @@
-# Gately360 CRM — Real Estate Customer & Sales Management
+# Gately360 CRM
 
-> **One connected workspace for enquiries, sales relationships and property-led customer journeys.**
+> **Manage every enquiry, customer and sales follow-up in one place.**
 
-Gately360 CRM helps real-estate developers, sales agencies, channel-led businesses and hybrid organisations bring customer enquiries, sales teams, follow-ups, campaigns and property context into a governed workspace.
+Gately360 CRM helps real-estate developers, brokers and sales teams organise leads, manage customer relationships and keep sales activity moving.
 
-**From first enquiry to customer relationship — with clearer ownership, better follow-through and measurable sales activity.**
+## What you get
 
-[Explore the sales-team revision guide](sales-enablement.md) · [Review CRM testing guidance](leads.md)
+### 1. Lead management
+- Capture and maintain customer enquiries.
+- Assign leads to salespeople and teams.
+- Track lead status and sales stage.
+- Search, filter and organise leads.
+- View lead details and activity history.
+- Use bulk actions where permitted.
 
----
+### 2. Contact management
+- Keep customer details in one place.
+- Link contacts with their enquiries.
+- View related activity and customer history.
+- Find customer records quickly.
 
-## The business challenge
+### 3. Sales pipeline
+- See leads at each stage of the sales process.
+- Track progress and pending follow-ups.
+- Help managers identify delays and bottlenecks.
 
-Real-estate sales teams often work across disconnected lead sheets, personal inboxes, campaign reports, call notes and property registers. This makes it harder to answer basic operating questions:
-
-- Who owns this enquiry, and what happens next?
-- Has the customer already been contacted?
-- Which campaign or source generated the lead?
-- What project, configuration or unit is the customer interested in?
-- Was a site visit scheduled, completed and followed up?
-- Which leads are ageing or waiting for action?
-- Can managers understand pipeline movement and team activity?
-
-Gately360 CRM is designed to connect these activities while respecting tenant boundaries, role permissions and operational audit requirements.
-
-## What the CRM brings together
-
-### 1. Lead acquisition and management
-
-- Central lead workspace and lead records.
-- Lead source and campaign attribution.
-- Assignment, reassignment and ownership visibility.
-- Configurable pipeline stages and lead status tracking.
-- Search, filters, saved views and paginated registers.
-- Bulk assignment and permitted stage updates.
-- Lead details, activity timeline and related-record context.
-- Lead-to-contact relationship and conversion visibility.
-
-### 2. Contacts and customer relationships
-
-- Central contact directory and customer profiles.
-- Lead/contact relationships and ownership.
-- Customer activity and interaction history.
-- Search, filtering and record-level access controls.
-- Consent and communication history where enabled.
-
-### 3. Sales pipeline and follow-through
-
-- Pipeline and stage visibility.
-- Team and agent-oriented lead views.
-- Tasks, reminders and follow-up activities.
-- Lead ageing and pending-action visibility.
-- Site-visit and sales-journey context where configured.
-- Sales activity and conversion reporting.
-
-### 4. Project and property context
-
-- Customer requirements and property preferences.
-- Project, unit or listing context through connected inventory/sales workspaces.
-- Property-match information where available.
-- Handoff into the applicable sales, visit or booking workflow.
-
-Inventory availability, pricing, offers and booking confirmation remain governed by their respective modules and approval rules. A CRM enquiry is not a confirmed reservation or sale.
+### 4. Tasks and follow-ups
+- Record calls, meetings, notes and next steps.
+- Create tasks and reminders.
+- Keep follow-up activity connected to the customer record.
 
 ### 5. Campaigns and lead sources
+- Record where enquiries came from.
+- Organise campaigns and lead sources.
+- Review available source and campaign performance.
 
-- Campaign and source organisation.
-- Lead attribution and campaign-linked enquiries.
-- Campaign performance views and funnel context.
-- Lead-source performance analysis.
+### 6. Property and site-visit context
+- Keep customer requirements connected to relevant project or property information where enabled.
+- Coordinate site-visit activity where the required workflow is available.
+- Hand customers over to the relevant booking or operations process.
 
-### 6. Connectors and lead intake
-
-The codebase includes connector lifecycle foundations for:
+### 7. Lead connectors
+Supported connector foundations include:
 - Custom Webhook
 - Google Lead Forms
 - Meta Lead Ads
 
-Connector activation is configuration-dependent. It requires tenant-approved credentials, field mapping, source/campaign/assignee configuration and a trusted ingress gateway. Do not promise a live provider connection until it has been activated and tested in the customer's environment.
+A connector must be configured and tested for the customer's environment before it can be presented as live.
 
-### 7. Communications and consent
+### 8. Communication and automation
+- Keep communication and consent information with customer activity where enabled.
+- Use configured workflows to support follow-up and other routine actions.
+- Availability depends on the connected provider and tenant setup.
 
-The platform includes foundations for tenant/channel communication workflows, consent and opt-out controls, delivery callbacks and communication history. Email, WhatsApp, SMS and voice availability depends on provider configuration, customer consent, applicable Indian regulatory requirements and environment acceptance.
+### 9. Reports and team visibility
+- Review lead and pipeline summaries.
+- See available team and agent activity.
+- Understand source and campaign performance when data is available.
 
-### 8. Workflow automation
+### 10. Roles and access
+- Give team members access according to their role.
+- Control which CRM actions each role can perform.
+- Keep supported activity and changes traceable.
 
-- Tenant-scoped event-driven workflow foundations.
-- Trigger and condition-based processing.
-- Follow-up task, notification and template-action foundations.
-- Execution history and failure/retry visibility.
+## How a sales team uses Gately360 CRM
 
-Advanced capabilities such as a full visual branching canvas, reusable/versioned templates, dry-run preview and maker-checker automation approval are not to be represented as generally available without separate product approval.
+<ol>
+<li><strong>Capture:</strong> Add an enquiry or receive it from an enabled source.</li>
+<li><strong>Assign:</strong> Give the lead to the right salesperson.</li>
+<li><strong>Connect:</strong> Link the lead with the customer contact.</li>
+<li><strong>Follow up:</strong> Record calls, meetings, notes and tasks.</li>
+<li><strong>Progress:</strong> Move the lead through the sales pipeline.</li>
+<li><strong>Visit:</strong> Arrange a site visit where the workflow is enabled.</li>
+<li><strong>Handover:</strong> Continue into the relevant booking and operations process.</li>
+<li><strong>Review:</strong> Managers check pipeline and team activity.</li>
+</ol>
 
-### 9. Reporting and sales intelligence
+## Who is it for?
 
-- Lead and pipeline summaries.
-- Source and campaign performance.
-- Team/agent activity and follow-up visibility.
-- Sales funnel context across leads, visits and bookings where the connected data is available.
-- Explainable lead-scoring foundation.
+- **Real-estate developers:** Manage project enquiries and sales teams.
+- **Brokers and agencies:** Assign leads and track agent follow-ups.
+- **Channel-led teams:** Keep customer and sales activity organised.
+- **Hybrid businesses:** Manage developer and agency sales activity in a connected workspace.
 
-Lead scoring is rules-based (explainable_rules_v1), not a trained machine-learning prediction. AI-enhanced scoring and automatic AI-generated customer outreach are not enabled. Weighted forecasting must not be promised until a tenant-approved historical calibration model is available.
+## Before promising a feature
 
-### 10. Governance and access control
+Some features depend on tenant setup, permissions or an external provider. Always check the customer's environment before promising a live connector, WhatsApp/SMS/email delivery, automation, property matching, site visits or a report.
 
-- Tenant-scoped workspace and data access.
-- Owner, Admin, Manager, Agent and Auditor role templates.
-- Permission-gated CRM operations.
-- Team and record ownership controls.
-- Audit and activity history for supported operations.
-
-Actual access depends on the customer's configured roles, permissions and tenant setup.
-
-## Business outcomes
-
-| Business priority | How Gately360 CRM helps |
-|---|---|
-| Reduce lead leakage | Clear ownership, status and follow-up visibility |
-| Improve response discipline | Tasks, reminders and ageing indicators |
-| Understand marketing quality | Source and campaign attribution |
-| Coordinate sales activity | Shared pipeline and customer history |
-| Improve customer continuity | Related leads, contacts and activity context |
-| Strengthen management oversight | Team visibility, reports and permission controls |
-| Connect sales to operations | Project, inventory, visit and booking handoffs |
-
-## A typical customer journey
-
-1. **Capture** — an enquiry enters through an enabled source or is created by an authorised team member.
-2. **Qualify** — the sales team records customer requirements and checks for existing records.
-3. **Assign** — ownership is allocated to the appropriate team member.
-4. **Engage** — calls, meetings, notes and follow-up tasks are recorded through enabled workflows.
-5. **Match** — the team reviews relevant project or property context.
-6. **Visit** — a site visit or appointment is coordinated where the relevant workflow is enabled.
-7. **Progress** — the opportunity moves through permitted sales stages.
-8. **Handoff** — booking and post-sales processes continue in their designated modules.
-9. **Review** — managers inspect pipeline, source, campaign and activity performance.
-
-## Designed for real-estate operating models
-
-- **Developers:** organise project enquiries, sales ownership and customer follow-through.
-- **Sales agencies:** manage lead allocation, agent activity and campaign/source performance.
-- **Channel-led organisations:** maintain governed relationships and sales handoffs.
-- **Hybrid businesses:** operate agency and developer workflows within the applicable tenant and permission boundaries.
-
-## What to confirm before a product demonstration
-
-A demonstration must use an approved tenant and role. Confirm:
-- Which CRM workspaces are enabled in the target environment.
-- Which lead sources and connectors are configured and active.
-- Which communication providers are connected and approved for test use.
-- Which automation rules and background workers are active.
-- Whether project/unit matching and site-visit workflows are available.
-- Which reports have populated source data.
-- Which actions the demonstration user is permitted to perform.
-
-## Product availability statement
-
-This page describes the Gately360 CRM product scope and repository-backed foundations. It is not a promise that every capability is activated in every tenant or release. Connector activation, external communications, automation execution, property/inventory handoffs and reporting depend on configuration, permissions, provider readiness and acceptance testing. Sales commitments must follow the approved capability and release matrix.
+Lead scoring currently uses explainable rules; do not describe it as AI-predicted conversion. A CRM pipeline stage is not a confirmed booking. Booking and inventory confirmation happen in their respective workflows.
 
 ---
 
-**Gately360 — Real Estate Operations, connected.**
+**Gately360 CRM — from first enquiry to the next customer action.**
+
+[Sales team: revise the CRM demo](sales-enablement.md)
