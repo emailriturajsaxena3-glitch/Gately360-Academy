@@ -46,6 +46,8 @@ nav:
   - Organisation Owner-to-Team setup: organisation-onboarding.md
   - Product guides:
       - CRM:
+          - CRM sales enablement: crm/sales-enablement.md
+          - CRM feature brochure: crm/feature-brochure.md
           - Contacts: crm/contacts.md
           - Leads: crm/leads.md
           - Activities and follow-ups: crm/activities.md
