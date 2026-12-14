@@ -106,6 +106,8 @@ Gately360 CRM helps real-estate developers, agencies and channel-led sales teams
 
 ## Explore the CRM
 
+- [Open the visual CRM feature overview](feature-overview.html) — a complete, customer-facing tour of the CRM offering.
+
 - [Lead management](leads.md) — lead records, ownership and pipeline work.
 - [Contacts](contacts.md) — customer profiles and relationships.
 - [Activities & follow-ups](activities.md) — tasks and next actions.
